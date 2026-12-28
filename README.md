@@ -9,9 +9,9 @@ Built on a MacBook Pro (Apple M3 Pro) using UTM, with Windows Server 2025 Server
 | Lab | Topic | Status |
 | --- | --- | --- |
 | [1](lab-01-domain-controller) | Domain controller (AD DS, DNS, OUs) on Server Core | Complete |
-| 2 | Join Windows 11 to the domain | Complete |
-| 3 | Help desk ticket drills in AD | Complete |
-| 4 | Group Policy and file shares | Complete |
+| [2](lab-02-domain-join) | Join Windows 11 to the domain | Complete |
+| [3](lab-03-helpdesk-tickets) | Help desk ticket drills in AD | Complete |
+| [4](lab-04-group-policy) | Group Policy and file shares | Complete |
 | [5](lab-05-entra-id) | Microsoft Entra ID administration: Conditional Access, PIM, ID Protection, SSO, access governance and Microsoft Graph | Complete |
 
 ## Skills covered
