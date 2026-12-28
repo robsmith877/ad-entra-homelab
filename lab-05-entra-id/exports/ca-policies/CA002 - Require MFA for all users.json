@@ -1,0 +1,150 @@
+﻿{
+    "Conditions":  {
+                       "Applications":  {
+                                            "ApplicationFilter":  {
+                                                                      "Mode":  null,
+                                                                      "Rule":  null
+                                                                  },
+                                            "ExcludeApplications":  [
+
+                                                                    ],
+                                            "IncludeApplications":  [
+                                                                        "All"
+                                                                    ],
+                                            "IncludeAuthenticationContextClassReferences":  [
+
+                                                                                            ],
+                                            "IncludeUserActions":  [
+
+                                                                   ]
+                                        },
+                       "AuthenticationFlows":  {
+                                                   "TransferMethods":  null
+                                               },
+                       "ClientAppTypes":  [
+                                              "all"
+                                          ],
+                       "ClientApplications":  {
+                                                  "ExcludeServicePrincipals":  null,
+                                                  "IncludeServicePrincipals":  null,
+                                                  "ServicePrincipalFilter":  {
+                                                                                 "Mode":  null,
+                                                                                 "Rule":  null
+                                                                             }
+                                              },
+                       "Devices":  {
+                                       "DeviceFilter":  {
+                                                            "Mode":  null,
+                                                            "Rule":  null
+                                                        }
+                                   },
+                       "InsiderRiskLevels":  null,
+                       "Locations":  {
+                                         "ExcludeLocations":  null,
+                                         "IncludeLocations":  null
+                                     },
+                       "Platforms":  {
+                                         "ExcludePlatforms":  null,
+                                         "IncludePlatforms":  null
+                                     },
+                       "ServicePrincipalRiskLevels":  [
+
+                                                      ],
+                       "SignInRiskLevels":  [
+
+                                            ],
+                       "UserRiskLevels":  [
+
+                                          ],
+                       "Users":  {
+                                     "ExcludeGroups":  [
+
+                                                       ],
+                                     "ExcludeGuestsOrExternalUsers":  {
+                                                                          "ExternalTenants":  {
+                                                                                                  "MembershipKind":  null
+                                                                                              },
+                                                                          "GuestOrExternalUserTypes":  null
+                                                                      },
+                                     "ExcludeRoles":  [
+
+                                                      ],
+                                     "ExcludeUsers":  [
+                                                          "9cd2d068-f116-4274-b009-586afac26806"
+                                                      ],
+                                     "IncludeGroups":  [
+
+                                                       ],
+                                     "IncludeGuestsOrExternalUsers":  {
+                                                                          "ExternalTenants":  {
+                                                                                                  "MembershipKind":  null
+                                                                                              },
+                                                                          "GuestOrExternalUserTypes":  null
+                                                                      },
+                                     "IncludeRoles":  [
+
+                                                      ],
+                                     "IncludeUsers":  [
+                                                          "All"
+                                                      ]
+                                 }
+                   },
+    "CreatedDateTime":  "\/Date(1797955376683)\/",
+    "DeletedDateTime":  null,
+    "Description":  null,
+    "DisplayName":  "CA002 - Require MFA for all users",
+    "GrantControls":  {
+                          "AuthenticationStrength":  {
+                                                         "AllowedCombinations":  null,
+                                                         "CombinationConfigurations":  null,
+                                                         "CreatedDateTime":  null,
+                                                         "Description":  null,
+                                                         "DisplayName":  null,
+                                                         "Id":  null,
+                                                         "ModifiedDateTime":  null,
+                                                         "PolicyType":  null,
+                                                         "RequirementsSatisfied":  null
+                                                     },
+                          "BuiltInControls":  [
+                                                  "mfa"
+                                              ],
+                          "CustomAuthenticationFactors":  [
+
+                                                          ],
+                          "Operator":  "OR",
+                          "TermsOfUse":  [
+
+                                         ]
+                      },
+    "Id":  "1803715e-6458-43b4-9225-ca609f07a1f3",
+    "ModifiedDateTime":  "\/Date(1797955751086)\/",
+    "SessionControls":  {
+                            "ApplicationEnforcedRestrictions":  {
+                                                                    "IsEnabled":  null
+                                                                },
+                            "CloudAppSecurity":  {
+                                                     "CloudAppSecurityType":  null,
+                                                     "IsEnabled":  null
+                                                 },
+                            "DisableResilienceDefaults":  null,
+                            "PersistentBrowser":  {
+                                                      "IsEnabled":  null,
+                                                      "Mode":  null
+                                                  },
+                            "SecureSignInSession":  {
+                                                        "IsEnabled":  null
+                                                    },
+                            "SignInFrequency":  {
+                                                    "AuthenticationType":  null,
+                                                    "FrequencyInterval":  null,
+                                                    "IsEnabled":  null,
+                                                    "Type":  null,
+                                                    "Value":  null
+                                                }
+                        },
+    "State":  "enabled",
+    "TemplateId":  null,
+    "AdditionalProperties":  {
+
+                             }
+}
